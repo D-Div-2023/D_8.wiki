@@ -16,9 +16,9 @@
 # Establishing Means-Morphological Chart
 |Sno|Sub functions| Means1|Means2|Means3|Means4|
 |---|-------------|-------|------|------|------|
-|1.| Motor|
-|2.| Movement Controller|
-|3.| cleaning|
-|4.| Process Completion|
-|5.| solar panel|
+|1.|rotation|<img src="
+|2.| Movement Controller|<img src="
+|3.| cleaning|<img src="
+|4.| Process Completion|<img src="
+|5.| solar panel|<img src="
 
