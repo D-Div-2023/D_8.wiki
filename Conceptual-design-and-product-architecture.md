@@ -16,7 +16,7 @@
 # Establishing Means-Morphological Chart
 |Sno|Sub functions| Means1|Means2|Means3|Means4|
 |---|-------------|-------|------|------|------|
-|1.|rotation|<img src="https://github.com/D-Div-2023/D_8/blob/main/stepper.jpg" height=100px width=100px/>|
+|1.|rotation|<img src="https://github.com/D-Div-2023/D_8/blob/main/stepper.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/servo.jpg" height=100px width=100px/>|<img src="
 |  |        |Stepper motor|Servo motor|Dc motor|
 |2.| Movement Controller|<img src="
 |3.| cleaning|<img src="
