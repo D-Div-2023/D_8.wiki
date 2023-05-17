@@ -16,9 +16,9 @@
 # Establishing Means-Morphological Chart
 |Sno|Sub functions| Means1|Means2|Means3|Means4|
 |---|-------------|-------|------|------|------|
-|1.|Sensing Unit|
-|2.|Cleaning Unit|
-|3.|Usuage Unit|
-|4.|Shifting Unit|
-|5.|Interface Unit|
+|1.| Motor|
+|2.| Movement Controller|
+|3.| cleaning|
+|4.| Process Completion|
+|5.| solar panel|
 
