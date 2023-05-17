@@ -16,8 +16,8 @@
 # Establishing Means-Morphological Chart
 |Sno|Sub functions| Means1|Means2|Means3|Means4|
 |---|-------------|-------|------|------|------|
-|1.|rotation|<img src="https://github.com/D-Div-2023/D_8/blob/main/stepper.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/servo.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/dc.jpg" height=100px width=100px/>|
-|  |        |Stepper motor|Servo motor|Dc motor|
+|1.|rotation|<img src="https://github.com/D-Div-2023/D_8/blob/main/stepper.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/servo.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/dc.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/shaded.jpg" height=100px width=100px/>|
+|  |        |Stepper motor|Servo motor|Dc motor|Shaded pole|
 |2.| Movement Controller|<img src="
 |3.| cleaning|<img src="
 |4.| Process Completion|<img src="https://github.com/D-Div-2023/D_8/blob/main/inch%20tft%20lcd.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/super%20debug.jpg" height=100px width=100px/>"|<img src="https://github.com/D-Div-2023/D_8/blob/main/iduino.jpg" height=100px width=100px/>|
