@@ -24,6 +24,6 @@
 |   |      |Scrub brush|Bottle brush|Spiral brush|Sponge brush|
 |4.| Process Completion|<img src="https://github.com/D-Div-2023/D_8/blob/main/inch%20tft%20lcd.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/super%20debug.jpg" height=100px width=100px/>"|<img src="https://github.com/D-Div-2023/D_8/blob/main/iduino.jpg" height=100px width=100px/>|
 |  |                 |Inch tft LCD display|Super Debug 16*2|Iduino LCD display|
-|5.| solar panel|<img src="
-|  |   |
+|5.| solar panel|<img src="https://github.com/D-Div-2023/D_8/blob/main/Photovoltaic%20.jpg" height=100px width=100px/>|<img src="
+|  |   |Photovoltaic Solar panel|Polycrystalline solar panel|Thin Film solar panel|
 
