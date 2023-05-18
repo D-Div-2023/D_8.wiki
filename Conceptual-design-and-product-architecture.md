@@ -18,7 +18,7 @@
 |---|-------------|-------|------|------|------|
 |1.|rotation|<img src="https://github.com/D-Div-2023/D_8/blob/main/stepper.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/servo.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/dc.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/shaded.jpg" height=100px width=100px/>|
 |  |        |Stepper motor|Servo motor|Dc motor|Shaded pole|
-|2.| Movement Controller|<img src="
+|2.| Movement Controller|<img src="https://github.com/D-Div-2023/D_8/blob/main/bluetooth.jpg" height=100px width=100px/>|
 |3.| cleaning|<img src="https://github.com/D-Div-2023/D_8/blob/main/scrubbrush.jpg" height=100px weidth=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/bottlebrush.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/spiralbrush.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/spongebrush.jpg" height=100px width=100px/>|
 |4.| Process Completion|<img src="https://github.com/D-Div-2023/D_8/blob/main/inch%20tft%20lcd.jpg" height=100px width=100px/>|<img src="https://github.com/D-Div-2023/D_8/blob/main/super%20debug.jpg" height=100px width=100px/>"|<img src="https://github.com/D-Div-2023/D_8/blob/main/iduino.jpg" height=100px width=100px/>|
 |  |                 |Inch tft LCD display|Super Debug 16*2|Iduino LCD display|
