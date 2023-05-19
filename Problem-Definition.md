@@ -161,10 +161,10 @@ td
 
 </html>
 
-
-
-
-
+## 1.2 Basic Survey and Requirements
+|S.No|Observation from surveys|Requirements|
+|----|------------------------|------------|
+|1|
 
 
 
