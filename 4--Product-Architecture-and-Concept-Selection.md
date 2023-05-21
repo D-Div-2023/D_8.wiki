@@ -9,3 +9,6 @@
 3. Usuage Unit
 4. Shifting Unit
 5. Interface Unit
+
+
+# 4.3 Interaction details
