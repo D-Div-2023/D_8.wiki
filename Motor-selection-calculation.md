@@ -62,4 +62,28 @@ t=F* fos *r
   =3.12kg/cm
 
 hence we are using dc motor with 60 rpm
+
+## power calculation
+|5v|quantity|current|Total current|
+|---|----|----|----|
+|Arduino mega 2560|1|400mA|400mA*FOS=600mA*1.5=0.6A|
+
+total current=0.6A
+
+power=VI
+
+   =5 *0.6=3W
+
+|12v|quantity|current|Total current|
+|--|--|---|--|
+|DC motor|1|300mA|600mA*FOS=600mA*1.5=0.9A|
+
+total current=0.9A
+
+power =VI
+
+     =12*0.9
+
+      =10.8W
+
  
