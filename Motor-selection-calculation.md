@@ -57,7 +57,7 @@ F=coefficient of friction*m
 ## torque calculation
 t=F* fos *r
 
-  1.04*1.5*2
+  1.04 * 1.5*2
 
   =3.12kg/cm
 
