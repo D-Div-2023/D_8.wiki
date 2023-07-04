@@ -66,7 +66,7 @@ hence we are using dc motor with 60 rpm
 ## power calculation
 |5v|quantity|current|Total current|
 |---|----|----|----|
-|Arduino mega 2560|1|400mA|400mA*FOS=600mA*1.5=0.6A|
+|Arduino mega 2560|1|400mA|400mA*FOS=400mA*1.5=0.6A|
 
 total current=0.6A
 
@@ -76,7 +76,7 @@ power=VI
 
 |12v|quantity|current|Total current|
 |--|--|---|--|
-|DC motor|1|300mA|600mA*FOS=600mA*1.5=0.9A|
+|DC motor|1|600mA|600mA*FOS=600mA*1.5=0.9A|
 
 total current=0.9A
 
