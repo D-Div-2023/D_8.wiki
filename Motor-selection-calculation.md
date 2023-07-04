@@ -54,7 +54,7 @@ F=coefficient of friction*m
 
    =1.04kg
 
-## torque calculation
+# torque calculation
 t=F* fos *r
 
   1.04 * 1.5*2
@@ -63,7 +63,7 @@ t=F* fos *r
 
 ## Hence we are using DC motor with 60 rpm
 
-## power calculation
+# power calculation
 |5v|quantity|current|Total current|
 |---|----|----|----|
 |Arduino mega 2560|1|400mA|400mA*FOS=400mA*1.5=0.6A|
