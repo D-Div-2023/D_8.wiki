@@ -69,6 +69,7 @@ t=F* fos *r
 |Arduino mega 2560|1|400mA|400mA*FOS=400mA*1.5=0.6A|
 
 total current=0.6A
+As 0.6A is not available we use 1A.
 
 power=VI
 
@@ -79,6 +80,7 @@ power=VI
 |DC motor|1|600mA|600mA*FOS=600mA*1.5=0.9A|
 
 total current=0.9A
+As 0.9A is not available we use 1A.
 
 power =VI
 
