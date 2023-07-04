@@ -59,9 +59,9 @@ t=F* fos *r
 
   1.04 * 1.5*2
 
-  =3.12kg/cm
+  ## 3.12kg/cm
 
-hence we are using dc motor with 60 rpm
+## Hence we are using DC motor with 60 rpm
 
 ## power calculation
 |5v|quantity|current|Total current|
