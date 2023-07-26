@@ -25,11 +25,13 @@ mass=density*volume
        1.18*465.8
 
    =549.74g
+
 mass of the sideplates=200g
 
 mass of the brush=100g
 
 mass of the lead screw=200g
+
 total mass=639.48+549.74+200+100
 
          =1.489kg
