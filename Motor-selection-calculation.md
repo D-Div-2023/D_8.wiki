@@ -32,22 +32,22 @@ mass of the brush=100g
 
 mass of the lead screw=200g
 
-total mass=639.48+549.74+200+100
+total mass=639.48+549.74+200+100+200
 
-         =1.489kg
+         =1.68kg
 
 F=coefficient of friction*m
 
    0.4*1.48
 
-   =0.596kg
+   =0.672kg
 
 # torque calculation
 t=F* fos *r
 
-  1.04 * 0.596*2
+  1.04 * 0.672*2
 
-  ## 1.23kg/cm
+  ## 1.39kg/cm
 
 ## Hence we are using DC motor with 200rpm
 
