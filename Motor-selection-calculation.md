@@ -2,66 +2,52 @@
 mass of the baseplate
 volume=l*b*h
       
- 35.56*7.62*3.5
+ 35.56*7.62*2
 
-        =948.38cm^3 
+        =541.93cm^3 
 
 mass=density*volume
 
-     1.18*948.38
+     1.18*541.93
 
-     =1119.08g
+     =639.48g
 
 mass of the top plate
 
                volume= l*b*h
 
-                     20.38*11.43*3.5
+                     20.38*11.43*2
 
-                     =815.30cm^3
+                     =465.8cm^3
 
 mass=density*volume
 
-       1.18*815.30
+       1.18*465.8
 
-   =962.054g
+   =549.74g
+mass of the sideplates=200g
 
-mass of the brush=150g
+mass of the brush=100g
 
-mass of the rack and pinion
+mass of the lead screw=200g
+total mass=639.48+549.74+200+100
 
-     volume=l*b*h
-
-             38.5*2*1.5
-
-             115.5cm^3
-
-   mass=density*volume
-
-       3.2*115.5
-
-       369.6g
-
-total mass=1119.08+962.054+369.6+150
-
-           2600.734g
-
-         =2.60kg
+         =1.489kg
 
 F=coefficient of friction*m
 
-   0.4*2.60
+   0.4*1.48
 
-   =1.04kg
+   =0.596kg
 
 # torque calculation
 t=F* fos *r
 
-  1.04 * 1.5*2
+  1.04 * 0.596*2
 
-  ## 3.12kg/cm
+  ## 1.23kg/cm
 
-## Hence we are using DC motor with 60 rpm
+## Hence we are using DC motor with 200rpm
 
 # power calculation
 |5v|quantity|current|Total current|
